@@ -363,8 +363,11 @@ Contributions, bug reports, and feature suggestions are welcome. For substantial
 
 ## License
 
-No license file was present in the supplied source archive. Unless a license is added to the repository, all rights remain with the copyright holder and reuse is not automatically granted.
+ORAYA is licensed under the MIT License.
 
+You are free to use, modify, and distribute this software in accordance with the terms of the licence. See the LICENSE file for details.
+
+Copyright © 2026 Rishika Popli.
 ---
 
 <div align="center">
